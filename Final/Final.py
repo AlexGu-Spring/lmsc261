@@ -62,7 +62,6 @@ def switch_bank(event):
         image_label.configure(image=ctk_image)
         drum_bank = 1
 
-
 # Theme
 tk.set_appearance_mode("light")
 
